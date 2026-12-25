@@ -9,6 +9,20 @@ gate blocks every candidate that fails its criteria. On the separate M5
 benchmark (30,490 series), hierarchical LightGBM reaches WRMSSE 0.813 vs.
 0.870 seasonal-naive. The MRTS side is a governance result. No model cleared the gate, so none was promoted.
 
+## Contents
+
+- [The scoreboard](#the-scoreboard)
+- [Two datasets, two lessons](#two-datasets-two-lessons)
+- [How it works](#how-it-works)
+- [What is implemented](#what-is-implemented)
+- [Run and verify](#run-and-verify)
+- [Reproduce the measurements](#reproduce-the-measurements)
+- [Repository map](#repository-map)
+- [Limits -- stated, not hidden](#limits----stated-not-hidden)
+- [The research story](#the-research-story)
+- [The v1 → v2 story](#the-v1-v2-story)
+- [Data, artifacts, and licensing](#data-artifacts-and-licensing)
+
 
 **An evidence-first forecasting platform** rebuilt from an undergraduate project. Every number below is measured, every model decision went through a predeclared gate, and the serving contract stays dark until a model earns the right to forecast.
 
