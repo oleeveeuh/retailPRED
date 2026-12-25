@@ -1,4 +1,4 @@
-# retailpred — field notes
+# retailpred
 
 **Abstract.** Forecast evaluation on revised data is biased when models are
 scored against values unavailable at decision time. I rebuild retail
@@ -7,8 +7,7 @@ forecasting on Census MRTS vintages with point-in-time backtesting across
 under naive scoring loses to the theta method, and a predeclared promotion
 gate blocks every candidate that fails its criteria. On the separate M5
 benchmark (30,490 series), hierarchical LightGBM reaches WRMSSE 0.813 vs.
-0.870 seasonal-naive. Limitation: MRTS results are a governance result, not a
-forecasting win; no model was promoted.
+0.870 seasonal-naive. The MRTS side is a governance result. No model cleared the gate, so none was promoted.
 
 
 **An evidence-first forecasting platform** rebuilt from an undergraduate project. Every number below is measured, every model decision went through a predeclared gate, and the serving contract stays dark until a model earns the right to forecast.
